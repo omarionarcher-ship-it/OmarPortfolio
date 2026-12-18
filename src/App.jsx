@@ -1,4 +1,5 @@
 import "./App.css";
+import ContactForm from "./ContactForm";
 
 function App() {
   const skills = [
@@ -173,6 +174,7 @@ function App() {
             You can connect with me through my professional profiles
             or contact information.
           </p>
+          <ContactForm />
         </section>
       </main>
 
