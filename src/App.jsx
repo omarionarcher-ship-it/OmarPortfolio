@@ -84,7 +84,7 @@ function App() {
             <div className="avatar">OA</div>
             <h3>Omar Archer</h3>
             <p>Software Engineering Student</p>
-            <span>Learning • Building • Improving</span>
+            <span>Learning • Building • Growing</span>
           </div>
         </section>
 
